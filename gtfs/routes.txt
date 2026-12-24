@@ -35,4 +35,3 @@ SCO_1b,NSWTrains,SCO,Bondi Junction and Central to Port Kembla,South Coast Line,
 SCO_2a,NSWTrains,SCO,Bomaderry to Central and Bondi Junction,South Coast Line,2,,005AA3,FFFFFF
 SCO_2b,NSWTrains,SCO,Port Kembla to Central and Bondi Junction,South Coast Line,2,,005AA3,FFFFFF
 T3_1a,SydneyTrains,T3,City Circle to Liverpool via Regents Park,T3 Liverpool & Inner West Line,2,,F37021,FFFFFF
-T3_1b,SydneyTrains,T3,City Circle to Liverpool via Regents Park,T3 Liverpool & Inner West Line,2,,F37021,FFFFFF
